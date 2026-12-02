@@ -1,19 +1,19 @@
 /**
- * Terms of Service for Frontier Intelligence LLC / Morpheus Inference API
- * Last updated: February 25, 2026
+ * Terms of Service for ABSGrafx LLC / Morpheus Inference API
+ * Last updated: December 2, 2026
  */
 
 export const TERMS_OF_SERVICE_CONTENT = `# **TERMS OF SERVICE**
 
-**Last updated: February 25, 2026**
+**Last updated: December 2, 2026**
 
 ---
 
 ## **Agreement to Our Legal Terms**
 
-These Terms of Service ("Legal Terms" or "Terms") constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you"), and **Frontier Intelligence LLC** ("Company," "we," "us," or "our"), concerning your access to and use of the Morpheus Inference API and any related products and services that refer or link to these Legal Terms (collectively, the "Services").
+These Terms of Service ("Legal Terms" or "Terms") constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you"), and **ABSGrafx LLC** ("Company," "we," "us," or "our"), concerning your access to and use of the Morpheus Inference API and any related products and services that refer or link to these Legal Terms (collectively, the "Services").
 
-You can contact us by email at **frontierintelligence@proton.me**.
+You can contact us by email at **info@absgrafx.com**.
 
 You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. **IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY.**
 
@@ -67,7 +67,7 @@ The Services are not intended for distribution to, or use by, any person or enti
 
 You acknowledge that:
 
-* Frontier Intelligence LLC operates as an API frontend layer and does not host, operate, or control the underlying AI models.
+* ABSGrafx LLC operates as an API frontend layer and does not host, operate, or control the underlying AI models.
 * The AI models available through the Services are provided by third-party inference providers on the Morpheus Decentralized Inference Marketplace.
 * Model availability, performance, and behavior may vary and are subject to change without notice.
 * We do not guarantee the availability of any specific model at any time.
@@ -127,7 +127,7 @@ All credit purchases are final and non-refundable, except in the following circu
 * **Billing errors:** If you are charged incorrectly due to a system or processing error, we will refund the erroneous amount.
 * **Accidental duplicate charges:** If you are charged more than once for the same purchase, we will refund the duplicate charge(s).
 
-To request a refund for billing errors or duplicate charges, please contact us at frontierintelligence@proton.me with details of the transaction. Refunds will be processed to the original payment method.
+To request a refund for billing errors or duplicate charges, please contact us at info@absgrafx.com with details of the transaction. Refunds will be processed to the original payment method.
 
 ### **4.6 Credits Upon Termination**
 
@@ -304,7 +304,7 @@ If your account is terminated due to a breach of these Legal Terms:
 
 ### **12.3 Termination by You**
 
-You may terminate your account at any time through your account settings at app.mor.org or by contacting us at frontierintelligence@proton.me. Upon voluntary termination, any remaining credits are forfeited. No refunds will be issued for unused credits.
+You may terminate your account at any time through your account settings at app.mor.org or by contacting us at info@absgrafx.com. Upon voluntary termination, any remaining credits are forfeited. No refunds will be issued for unused credits.
 
 ### **12.4 Effect of Termination**
 
@@ -324,7 +324,7 @@ Nothing in these Legal Terms will be construed to obligate us to maintain and su
 
 ## **14. Governing Law**
 
-These Legal Terms shall be governed by and defined following the laws of the **State of Wyoming**, without regard to conflict of law principles.
+These Legal Terms shall be governed by and defined following the laws of the **State of South Dakota**, without regard to conflict of law principles.
 
 ---
 
@@ -338,10 +338,10 @@ To expedite resolution and control the cost of any dispute, controversy, or clai
 
 If the parties are unable to resolve a Dispute through informal negotiations, the Dispute shall be finally and exclusively resolved by binding arbitration.
 
-* **Arbitrator:** A mutually agreed-upon arbitrator. If the parties cannot agree on an arbitrator within fifteen (15) days of a demand for arbitration, either party may petition a court of competent jurisdiction in the State of Wyoming to appoint an arbitrator.
-* **Seat / Location:** Wyoming, or another location mutually agreed upon by the parties.
+* **Arbitrator:** A mutually agreed-upon arbitrator. If the parties cannot agree on an arbitrator within fifteen (15) days of a demand for arbitration, either party may petition a court of competent jurisdiction in the State of South Dakota to appoint an arbitrator.
+* **Seat / Location:** South Dakota, or another location mutually agreed upon by the parties.
 * **Language:** English.
-* **Governing Law:** Wyoming law (to the extent not preempted by applicable federal law).
+* **Governing Law:** South Dakota law (to the extent not preempted by applicable federal law).
 
 ### **15.3 Class Action Waiver**
 
@@ -434,7 +434,7 @@ A person who is not a party to these Legal Terms shall have no right to enforce 
 
 To resolve a complaint regarding the Services or to receive further information, please contact us at:
 
-**Frontier Intelligence LLC**
-Wyoming, United States
-Email: **frontierintelligence@proton.me**
+**ABSGrafx LLC**
+South Dakota, United States
+Email: **info@absgrafx.com**
 `;
