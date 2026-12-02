@@ -13,7 +13,7 @@ export const TERMS_OF_SERVICE_CONTENT = `# **TERMS OF SERVICE**
 
 These Terms of Service ("Legal Terms" or "Terms") constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you"), and **ABSGrafx LLC** ("Company," "we," "us," or "our"), concerning your access to and use of the Morpheus Inference API and any related products and services that refer or link to these Legal Terms (collectively, the "Services").
 
-You can contact us by email at **info@absgrafx.com**.
+You can contact us by email at **morgateway@absgrafx.com**.
 
 You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. **IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY.**
 
@@ -127,7 +127,7 @@ All credit purchases are final and non-refundable, except in the following circu
 * **Billing errors:** If you are charged incorrectly due to a system or processing error, we will refund the erroneous amount.
 * **Accidental duplicate charges:** If you are charged more than once for the same purchase, we will refund the duplicate charge(s).
 
-To request a refund for billing errors or duplicate charges, please contact us at info@absgrafx.com with details of the transaction. Refunds will be processed to the original payment method.
+To request a refund for billing errors or duplicate charges, please contact us at morgateway@absgrafx.com with details of the transaction. Refunds will be processed to the original payment method.
 
 ### **4.6 Credits Upon Termination**
 
@@ -304,7 +304,7 @@ If your account is terminated due to a breach of these Legal Terms:
 
 ### **12.3 Termination by You**
 
-You may terminate your account at any time through your account settings at app.mor.org or by contacting us at info@absgrafx.com. Upon voluntary termination, any remaining credits are forfeited. No refunds will be issued for unused credits.
+You may terminate your account at any time through your account settings at app.mor.org or by contacting us at morgateway@absgrafx.com. Upon voluntary termination, any remaining credits are forfeited. No refunds will be issued for unused credits.
 
 ### **12.4 Effect of Termination**
 
@@ -436,5 +436,5 @@ To resolve a complaint regarding the Services or to receive further information,
 
 **ABSGrafx LLC**
 South Dakota, United States
-Email: **info@absgrafx.com**
+Email: **morgateway@absgrafx.com**
 `;

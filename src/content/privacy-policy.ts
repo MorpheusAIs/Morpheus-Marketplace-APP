@@ -13,7 +13,7 @@ This Privacy Notice for **ABSGrafx LLC** ("we," "us," or "our") describes how an
 * Use the **Morpheus Inference API**, an AI service that allows users to purchase credits and consume them to access AI text generation and embedding capabilities through the Morpheus Decentralized Inference Marketplace
 * Engage with us in other related ways, including any marketing or events
 
-**Questions or concerns?** Reading this Privacy Notice will help you understand your privacy rights and choices. We are responsible for making decisions about how your personal information is processed. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at info@absgrafx.com.
+**Questions or concerns?** Reading this Privacy Notice will help you understand your privacy rights and choices. We are responsible for making decisions about how your personal information is processed. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at morgateway@absgrafx.com.
 
 ---
 
@@ -35,7 +35,7 @@ This summary provides key points from our Privacy Notice, but you can find out m
 
 **What are your rights?** Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about your privacy rights.
 
-**How do you exercise your rights?** The easiest way to exercise your rights is by emailing us at info@absgrafx.com. We will consider and act upon any request in accordance with applicable data protection laws.
+**How do you exercise your rights?** The easiest way to exercise your rights is by emailing us at morgateway@absgrafx.com. We will consider and act upon any request in accordance with applicable data protection laws.
 
 Want to learn more about what we do with any information we collect? Review the Privacy Notice in full.
 
@@ -224,7 +224,7 @@ We will only keep your personal information for as long as it is necessary for t
 
 When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.
 
-**Data Deletion Requests.** Upon receiving a valid deletion request, we will delete your personal information and usage data within thirty (30) days. To submit a deletion request, please email us at info@absgrafx.com.
+**Data Deletion Requests.** Upon receiving a valid deletion request, we will delete your personal information and usage data within thirty (30) days. To submit a deletion request, please email us at morgateway@absgrafx.com.
 
 ---
 
@@ -240,7 +240,7 @@ We have implemented appropriate and reasonable technical and organizational secu
 
 **In Short:** *We do not knowingly collect data from or market to children under 18 years of age.*
 
-We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 years of age. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at info@absgrafx.com.
+We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 years of age. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at morgateway@absgrafx.com.
 
 ---
 
@@ -273,7 +273,7 @@ Upon your request to terminate your account, we will deactivate or delete your a
 
 **Essential technologies:** Your browser settings may allow you to remove or block local storage and essential browser technologies. If you block essential technologies, this could affect certain account, wallet, or security features of our Services.
 
-If you have questions or comments about your privacy rights, you may email us at info@absgrafx.com.
+If you have questions or comments about your privacy rights, you may email us at morgateway@absgrafx.com.
 
 ---
 
@@ -359,7 +359,7 @@ Depending upon the state where you live, you may also have the following rights:
 
 ### **How to Exercise Your Rights**
 
-To exercise these rights, you can contact us by emailing us at info@absgrafx.com, or by referring to the contact details at the bottom of this document.
+To exercise these rights, you can contact us by emailing us at morgateway@absgrafx.com, or by referring to the contact details at the bottom of this document.
 
 Under certain US state data protection laws, you can designate an authorized agent to make a request on your behalf. We may deny a request from an authorized agent that does not submit proof that they have been validly authorized to act on your behalf in accordance with applicable laws.
 
@@ -371,7 +371,7 @@ If you submit the request through an authorized agent, we may need to collect ad
 
 ### **Appeals**
 
-Under certain US state data protection laws, if we decline to take action regarding your request, you may appeal our decision by emailing us at info@absgrafx.com. We will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may submit a complaint to your state attorney general.
+Under certain US state data protection laws, if we decline to take action regarding your request, you may appeal our decision by emailing us at morgateway@absgrafx.com. We will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may submit a complaint to your state attorney general.
 
 ---
 
@@ -387,7 +387,7 @@ We may update this Privacy Notice from time to time. The updated version will be
 
 If you have questions or comments about this notice, you may email us at:
 
-**info@absgrafx.com**
+**morgateway@absgrafx.com**
 
 ABSGrafx LLC
 South Dakota, United States
@@ -398,5 +398,5 @@ South Dakota, United States
 
 Based on the applicable laws of your country or state of residence in the US, you may have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law.
 
-You can manage your account information and delete your account directly at app.mor.org. To request deletion of your personal data and usage data, please email us at info@absgrafx.com. Data will be deleted within thirty (30) days of a valid request.
+You can manage your account information and delete your account directly at app.mor.org. To request deletion of your personal data and usage data, please email us at morgateway@absgrafx.com. Data will be deleted within thirty (30) days of a valid request.
 `;
