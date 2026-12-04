@@ -239,7 +239,7 @@
       "@eslint/eslintrc>minimatch": "3.1.4",
       "eslint>minimatch": "3.1.4",
       "postcss-selector-parser": "7.1.6",
-      "dompurify@<=3.4.16": ">=3.4.17",
+      "dompurify@<3.5.0": ">=3.5.0",
       "source-map-js@>=1.0.0 <1.2.2": ">=1.2.2",
       "follow-redirects@>=1.16.0 <1.16.2": ">=1.16.2",
       "undici@>=7.0.0 <7.30.1": ">=7.30.1",
