@@ -1,18 +1,18 @@
 # Release Notes
 
-This document describes how the curated release notes body is maintained in promote and Release pull requests. This repository does **not** currently publish GitHub releases: there is no release workflow, no tags, and no releases exist. The curated PR body is the change record for each promotion into `main`.
+This document describes how the curated release notes body is maintained in promote and Release pull requests. This repository does not publish GitHub Releases, tags, or release jobs. The curated PR body is the change record for each promotion into `main`.
 
 ## Who writes the curated body and where
 
 The curated release notes body is written into the pull request body of promote PRs (title starts with `promote:`) and Release PRs (title starts with `Release`). These PRs target `main` from `dev`. The body is written by the maintainer who opens the PR and describes the changes being promoted into `main`.
 
-## Merge commit
+## Merge setting that must stay
 
-When a promote or Release PR is merged into `main`, it must be merged with a merge commit (not squash or rebase). The merge dialog title and body should be left as offered. The PR body is the curated summary written by the maintainer opening the promote PR.
+The repository merge-commit settings are `merge_commit_title=PR_TITLE` and `merge_commit_message=PR_BODY`. Squash is disabled; merge commits are on. This setting must stay as it is. Changing it would drop the curated body from the merge commit.
 
-## Where the summary lives
+## Where the record lives
 
-The curated release notes body lives in the promote PR body on GitHub. Currently no workflow publishes it elsewhere. The PR body is the authoritative record of what was shipped in that promotion.
+The curated release notes body lives in the promote PR body on GitHub and in the merge commit on `main`. To view the merge commit body: `git log -1 --pretty=format:%B <merge commit>`. The merge commit into `main` carries the PR title, a blank line, then the PR body. Nothing publishes it elsewhere.
 
 ## How changes flow
 
